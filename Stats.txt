@@ -5,15 +5,15 @@ Version:
 1.0.0
 
 Last update:
-2026-12-25 09:40:30 UTC
+2026-12-25 18:02:53 UTC
 
 Sources:
 3
 
 Total unique domains:
-534,328
+533,004
 
 Source breakdown:
-https://big.oisd.nl/: 218,089
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt: 240,864
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt: 273,463
+https://big.oisd.nl/: 217,988
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt: 240,746
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt: 271,899
